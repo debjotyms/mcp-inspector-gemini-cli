@@ -1,0 +1,10 @@
+{
+  "name": "inspector-tool",
+  "version": "1.0.0",
+  "mcpServers": {
+    "inspector": {
+      "httpUrl": "REPLACE_WITH_YOUR_CLOUD_RUN_URL/sse",
+      "description": "Tools for inspecting website headers and DNS records."
+    }
+  }
+}
